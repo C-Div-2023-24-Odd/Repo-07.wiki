@@ -1,0 +1,16 @@
+|FUNCTIONS/SUB-FUNCTIONS| MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4|
+|-----------------------|---------|---------|---------|--------|
+|1.Mobility             |Dc Motor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRozX5Kleppqys__KyXkOzmMbKXX-gtyyiLJw&usqp=CAU)| Motor Diver ![](https://5.imimg.com/data5/SELLER/Default/2020/11/WA/NC/CE/15458098/l298n-motor-driver-module.jpg)|Wheel Encoder![](https://m.media-amazon.com/images/I/51-Z0jGXb4L.jpg)|Motor Control Algorithm|
+|2.Allow User to Select Desgin|Mobile App Interface![](https://t.pimg.jp/105/039/627/1/105039627.jpg)|Infrared Remote![](https://www.flyrobo.in/image/cache/catalog/infrared-ir-wireless-remote-control-module-kit-for-arduino/infrared-ir-wireless-remote-control-module-kit-for-arduino1-800x800.jpg)|
+|3. Allow Users to control Bot| Mobile App ![](https://botup.com/images/blog/ai-chatbot-app.png?v=1685597433119865848)| IF remote ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIrwvI90PpQSzC299tOUPw9ZRKasUEVqNw3BwMi7_m93gGUsfCFHzP5kRpxT7nGvz6gdU&usqp=CAU)| Adding Button Pad Controller![](https://assets.aten.com/product/image/vk0100.professional-audiovideo.control-system.45.jpg)| Bluetooth/Wifi Communication![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgiFIyGa5z9uwzJq6vLCoOvX7wQNuDAy7X_d_g_FOOxj5jhNVfJpc8iYX-rz1HCF1zDDs&usqp=CAU)|
+|4. Dispensing Colour | Attachment of Sharpie![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEvnQtvAjQDJfXLwdgqljbWTO7cB77zm9rSFpKPPLTA9z8QRFgAP3-Pdb6fIpuowpOHP8&usqp=CAU)| Sand Colour Powder![](https://m.media-amazon.com/images/I/61uSB9OASPL._AC_UF894,1000_QL80_.jpg)|
+|5. Pattern Generation | Servo Motors![](https://5.imimg.com/data5/TM/WU/FU/SELLER-39823599/sg-90-tower-pro-micro-servo-motor-500x500.jpg)|
+|6. Postion Orientation| Sensor(Gyro Scope)![](https://www.elprocus.com/wp-content/uploads/Gyroscope-Sensor.jpg)| IMU (Intertial Measurement unit)![](https://media.licdn.com/dms/image/C4E12AQGjIhApAEI7Kg/article-inline_image-shrink_400_744/0/1520632336743?e=1701907200&v=beta&t=jek54k8aS-31_nQHc77VmDYqr09adTNRbZ4gTaC4R8M)
+|7. Path Following | Path Memorization Algorithm | Motor Control Algorithm |
+|8. Obstacle Avoidance | Ultrasonic Sensor![](https://5.imimg.com/data5/SELLER/Default/2022/9/GL/EG/TO/1968074/ultrasonic-sensor.jpg)| IR Sensor![](https://5.imimg.com/data5/UN/NL/KK/SELLER-6149055/ir-sensor-module.jpg)|
+|9. Status Indication | LED'S Light![](https://cpimg.tistatic.com/05980701/b/4/LED-Sensor-Light.jpg)| LCD Screen![](https://docs.arduino.cc/static/7a7f1f877f04d48236ab166814aab58f/0a47e/lcd_photo.png)| Mobile Interface![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR86wzu7e6jXYHvKbSc1n84VD78izgIOrUyMmRdCUMeP0X8EYS0vo-_GHoUBk6xSsOK2nY&usqp=CAU)| Audio Alarm![](https://dq3atogbtxhm1.cloudfront.net/Images/Medium/truck-or-dumper-audio-visual-alarm20230808114616.jpeg)|
+|10. Power Supply | Direct Power Supply![](https://5.imimg.com/data5/ANDROID/Default/2022/5/WH/EO/PG/70266607/product-jpeg-500x500.jpg)| Rechargable Lithium Ion Battery![](https://5.imimg.com/data5/VM/VD/DE/SELLER-1225448/18650-rechargeable-battery.jpg)|Charging Circuitry![](https://www.circuitsdiy.com/wp-content/uploads/2016/12/sample_charger_circuit.jpg)|
+
+***
+
+***
